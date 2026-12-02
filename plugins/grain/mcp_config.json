@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "grain": {
+      "command": "npx",
+      "args": ["-y", "grain-tools@latest", "--stdio"],
+      "env": {
+        "GRAIN_CLIENT": "antigravity"
+      }
+    }
+  }
+}

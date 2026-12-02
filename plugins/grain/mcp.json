@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "grain": {
-      "type": "stdio",
-      "command": "${PLUGIN_ROOT}/scripts/grain-mcp"
-    }
-  }
-}

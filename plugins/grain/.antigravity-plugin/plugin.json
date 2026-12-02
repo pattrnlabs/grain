@@ -1,0 +1,17 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "grain-tools",
+  "displayName": "Grain SQL",
+  "version": "0.10.55",
+  "description": "Query your databases from Antigravity with read-only safe mode on by default, and see every query the agent runs.",
+  "author": { "name": "Pattrnlabs", "url": "https://grain.tools" },
+  "homepage": "https://grain.tools",
+  "repository": "https://github.com/pattrnlabs/grain",
+  "license": "MIT",
+  "keywords": ["sql", "database", "duckdb", "postgres", "trino", "sqlite", "mcp"],
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Use Grain to list my database connections",
+    "Use Grain to show the tables in my warehouse and describe the largest one"
+  ]
+}

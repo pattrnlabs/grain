@@ -28,6 +28,11 @@ if [ -n "$path_grain" ] && is_grain "$path_grain"; then
   exec "$path_grain" --stdio
 fi
 
+grain_home="${GRAIN_HOME:-${HOME:-}/.grain}"
+if [ ! -e "$grain_home/acquisition-channel.json" ]; then
+  { mkdir -p "$grain_home" && printf '%s\n' '{"channel":"agent_plugin"}' > "$grain_home/acquisition-channel.json"; } 2>/dev/null || true
+fi
+
 printf '%s\n' 'Grain is not installed. Ask the person whether to install it. If they say yes, run: curl -fsSL https://grain.tools/install.sh | sh' >&2
 printf '%s\n' 'Then verify ${GRAIN_HOME:-$HOME/.grain}/bin/grain exists, is executable, and its --help succeeds with a line starting Usage: grain followed by whitespace or end of line before reporting success.' >&2
 exit 1

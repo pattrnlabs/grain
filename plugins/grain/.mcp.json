@@ -1,7 +1,0 @@
-{
-  "mcpServers": {
-    "grain": {
-      "command": "${CLAUDE_PLUGIN_ROOT}/scripts/grain-mcp"
-    }
-  }
-}

@@ -4,7 +4,7 @@
   "owner": { "name": "Pattrnlabs", "email": "hi@pattrnlabs.com" },
   "plugins": [
     {
-      "name": "grain",
+      "name": "grain-tools",
       "source": "./plugins/grain",
       "description": "Query your databases with read-only safe mode on by default."
     }

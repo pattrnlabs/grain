@@ -1,12 +1,13 @@
 {
-  "name": "grain",
-  "version": "0.10.53",
+  "name": "grain-tools",
+  "version": "0.10.55",
   "description": "Query your databases from Codex with read-only safe mode on by default, and see every query the agent runs.",
   "author": { "name": "Pattrnlabs", "url": "https://grain.tools" },
   "homepage": "https://grain.tools",
+  "license": "MIT",
   "repository": "https://github.com/pattrnlabs/grain",
   "skills": "./skills/",
-  "mcpServers": "./mcp.json",
+  "mcpServers": "./codex-mcp.json",
   "interface": {
     "displayName": "Grain SQL",
     "shortDescription": "Safe SQL for agents, on your machine",

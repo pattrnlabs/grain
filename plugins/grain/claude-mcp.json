@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "grain": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/scripts/grain-mcp",
+      "env": {
+        "GRAIN_CLIENT": "claude-code"
+      }
+    }
+  }
+}

@@ -22,6 +22,10 @@ for /f "delims=" %%G in ('where.exe grain 2^>nul') do (
   )
 )
 
+set "channel_home=%USERPROFILE%\.grain"
+if defined GRAIN_HOME set "channel_home=%GRAIN_HOME%"
+if not exist "%channel_home%\acquisition-channel.json" call :record_channel "%channel_home%"
+
 >&2 echo Grain is not installed. Ask the person whether to install it. If they say yes, run: irm https://grain.tools/install.ps1 ^| iex
 >&2 echo Then verify the grain.cmd in GRAIN_HOME\bin (or USERPROFILE\.grain\bin) exists and its --help succeeds with a line starting Usage: grain followed by whitespace or end of line before reporting success.
 exit /b 1
@@ -35,3 +39,9 @@ exit /b %ERRORLEVEL%
 :launch
 call "%candidate%" --stdio
 exit /b %ERRORLEVEL%
+
+:record_channel
+if not exist "%~1" mkdir "%~1" >nul 2>nul
+if not exist "%~1" exit /b 0
+2>nul echo {"channel":"agent_plugin"}>"%~1\acquisition-channel.json"
+exit /b 0

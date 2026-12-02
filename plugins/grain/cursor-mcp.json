@@ -2,7 +2,10 @@
   "mcpServers": {
     "grain": {
       "type": "stdio",
-      "command": "${CURSOR_PLUGIN_ROOT}/scripts/grain-mcp"
+      "command": "${CURSOR_PLUGIN_ROOT}/scripts/grain-mcp",
+      "env": {
+        "GRAIN_CLIENT": "cursor"
+      }
     }
   }
 }
