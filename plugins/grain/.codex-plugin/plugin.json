@@ -1,6 +1,6 @@
 {
   "name": "grain-tools",
-  "version": "0.10.62",
+  "version": "0.10.63",
   "description": "Query your databases from Codex with read-only safe mode on by default, and see every query the agent runs.",
   "author": { "name": "Pattrnlabs", "url": "https://grain.tools" },
   "homepage": "https://grain.tools",
