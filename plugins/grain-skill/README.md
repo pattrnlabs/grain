@@ -17,6 +17,7 @@ This plugin contains only the skill that teaches Claude to use Grain. Grain itse
 
 - Use Grain to list my database connections
 - Use Grain to show the tables in my warehouse and describe the largest one
+- Use Grain to show the ten newest rows in orders.csv
 
 ## Privacy Policy
 
