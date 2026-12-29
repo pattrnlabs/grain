@@ -11,7 +11,7 @@ Grain lets Claude query your databases and data files from your own computer. Yo
 
 ## What you need
 
-This plugin contains only the skill that teaches Claude to use Grain. Grain itself is a separate program that you install on your computer from [grain.tools](https://grain.tools). If it is missing, Claude tells you and asks before it installs anything.
+This plugin contains only the skill that teaches Claude to use Grain. Grain itself is a separate program. Install it on your computer first by following the [install guide](https://grain.tools/docs/install). The plugin does not download or install it. If Grain is missing, Claude gives you that link.
 
 ## Try it
 
