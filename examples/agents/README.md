@@ -1,25 +1,37 @@
 # Using Grain from an AI agent
 
-Grain can serve your database connections to Claude Code, Cursor, and GitHub
-Copilot over MCP. Agents use the connections you've already set up in Grain,
-and every query an agent runs shows up in your Grain results panel.
+Grain lets your agent use the database connections you have set up in Grain.
+Every query an agent runs through Grain is there for you to read, with its SQL
+and its rows.
 
 ## Setup
 
-1. Install [Grain](https://marketplace.visualstudio.com/items?itemName=pattrnlabs.grain).
-2. Turn on `grain.mcpEnabled` in VS Code settings. MCP is off by default.
-3. Follow the steps for your client in the [MCP docs](https://grain.tools/docs/mcp).
+1. Install Grain.
 
-To check the server is reachable, run **Grain: Test MCP Server Connection**.
+   macOS and Linux:
+
+   ```sh
+   curl -fsSL https://grain.tools/install.sh | sh
+   ```
+
+   Windows PowerShell:
+
+   ```powershell
+   irm https://grain.tools/install.ps1 | iex
+   ```
+
+2. Open a new terminal, run `grain connect`, and pick your agents.
+3. Restart the agent.
+
+Steps for each agent are in [Connect your agent](https://grain.tools/docs/mcp).
 
 ## What an agent can do
 
-- Run queries against your connections
-- Explore a database: schemas, tables, and column types
-- Inspect result tabs, cancel a long query, or close a tab
-- List and manage connection profiles, without ever seeing a stored password
+- Run queries on your connections
+- Read schemas, tables and column types
+- Read query results and cancel a long query
 
-With `grain.mcpSafeMode` on (the default), agents can only run read-only SQL:
-`SELECT`, `SHOW`, `DESCRIBE`, `EXPLAIN`, `WITH`, and metadata queries.
+Safe mode is on when you install Grain. With it on, Grain refuses agent
+statements that change data. See [Safe mode](https://grain.tools/docs/safe-mode).
 
-See [`prompts.md`](prompts.md) for prompts that work well once you're connected.
+See [`prompts.md`](prompts.md) for prompts to try once you are connected.

@@ -2,8 +2,8 @@
 
 Please **do not** open a public GitHub issue for a security vulnerability.
 
-Report it privately through [GitHub Security Advisories](https://github.com/pattrnlabs/grain/security/advisories/new),
-or email **security@grain.tools**. Include:
+Report it privately with [GitHub's private report form](https://github.com/pattrnlabs/grain/security/advisories/new),
+or by email to **support@pattrnlabs.com**. Include:
 
 - What you found and its potential impact
 - Steps to reproduce

@@ -1,1 +1,20 @@
-Copyright (c) 2026 Pattrn Labs. All rights reserved.
+Copyright (c) 2026 Pattrnlabs. All Rights Reserved.
+
+This software and associated documentation files (the "Software") are the
+proprietary property of Pattrnlabs. No part of the Software may be copied,
+modified, merged, published, distributed, sublicensed, sold, or otherwise
+used, in whole or in part, except as expressly permitted in writing by
+Pattrnlabs or under a separate license agreement with Pattrnlabs.
+
+You may install and use the published Software (for example, from the VS Code
+Marketplace, Open VSX, npm, or the installer at grain.tools) for free, for
+personal or business work, under the terms of use at
+https://grain.tools/docs/terms. You may not resell it or present it as your
+own. No other license, express or implied, is granted under this notice.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+PATTRNLABS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
+AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

@@ -1,6 +1,6 @@
 # Contributing to Grain
 
-Grain is closed-source, so there's no code in this repository to contribute
+Grain is not open source, so there's no code in this repository to contribute
 to. This guide is about filing a *good issue* instead — it helps us fix
 things faster and helps you get a useful answer sooner.
 
@@ -33,15 +33,15 @@ Describe the problem you're facing, not just the solution you have in mind
 
 ## Asking a question
 
-Check the [FAQ](README.md#faq) and the [docs](https://grain.tools/docs) first.
+Check the [docs](https://grain.tools/docs) first.
 If your question isn't answered there, use the
 [Question template](.github/ISSUE_TEMPLATE/04-question.yml).
 
 ## Account-specific issues
 
-If your issue involves personal information — your license, your billing,
-or details about your own database you don't want public — email
-**support@grain.tools** instead of filing a public issue.
+If your issue involves private information, such as details about your own
+database, email
+**support@pattrnlabs.com** instead of filing a public issue.
 
 ## Security issues
 

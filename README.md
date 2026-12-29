@@ -1,162 +1,74 @@
-# Grain
+# Grain SQL
 
-**A fast SQL workspace for VS Code, and for the AI agents you work with.**
+**Let your agent query your database. See exactly what it ran.**
 
-[Docs](https://grain.tools/docs) · [Changelog](CHANGELOG.md) · [Report a bug](https://github.com/pattrnlabs/grain/issues/new?template=01-bug-report.yml) · [Ask a question](https://github.com/pattrnlabs/grain/issues/new?template=04-question.yml)
+Grain connects AI agents to your databases from your own computer. You can read the SQL and the rows behind every query an agent runs through Grain. You can also run your own `.sql` files in the same panel.
 
-[![VS Code Marketplace](https://vsmarketplacebadges.dev/version/pattrnlabs.grain.svg)](https://marketplace.visualstudio.com/items?itemName=pattrnlabs.grain)
-[![OpenVSX](https://img.shields.io/open-vsx/v/pattrnlabs/grain?label=OpenVSX&color=a60ee5)](https://open-vsx.org/extension/pattrnlabs/grain)
+![The Grain panel in VS Code showing the SQL of a query an agent ran](https://grain.tools/screenshots/vscode-agent-sql.png)
 
-Run SQL from any `.sql` file with `Ctrl+Enter` and get the results in a
-sortable grid inside VS Code. Passwords stay in your OS keychain, and Grain
-has no hosted service.
+- **Check the query, not just the answer.** Agent queries appear in their own tab in the Grain panel, with the SQL and the rows.
+- **Agent writes are refused by default.** Safe mode is on when you install Grain. You decide if you want to turn it off.
+- **Passwords stay out of the chat.** Your agent fills in the connection details. You type the password on a page on your own computer.
+- **Free, with no account.** Grain has no hosted service and no AI model of its own. You bring your own agent.
 
-![Run a query in Grain](media/demo/hero-run-query.gif)
+## Try it without a database
 
-## Quick start
+1. Install Grain SQL and open any folder.
+2. Open the **Grain** panel and choose **Try the demo**. Grain adds a small bookstore example to your folder.
+3. Put your cursor in a query and press `Cmd+Enter` on macOS, or `Ctrl+Enter` on Windows and Linux.
 
-1. Install Grain from the
-   [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=pattrnlabs.grain)
-   or [Open VSX](https://open-vsx.org/extension/pattrnlabs/grain) (for Cursor,
-   Windsurf, and VSCodium).
-2. Open a folder in VS Code. Grain adds its demo files there.
-3. Open the **Grain** panel and click **Try the Demo**.
-4. Put your cursor in any query in the file that opens and press `Ctrl+Enter`
-   (`Cmd+Enter` on macOS).
+The demo reads local CSV files.
 
-The demo reads two CSV files through Grain's built-in DuckDB connection, so
-there's nothing to set up. To query your own database, run
-**Grain: Manage Connections**, add a profile, and test it before you save.
+## Connect your agent
 
-![The Grain panel, annotated](media/demo/panel-annotated.png)
+1. Choose **Set up Grain** in the Grain panel. You can also install Grain from a terminal.
 
-If Grain is useful to you, a star on this repo helps other developers find it.
+   macOS and Linux:
 
-## Use Grain from an AI agent
+   ```sh
+   curl -fsSL https://grain.tools/install.sh | sh
+   ```
 
-Grain can serve your database connections to Claude Code, Cursor, and GitHub
-Copilot over MCP. Agents get read-only access by default, and every query an
-agent runs shows up in your Grain results panel, so you can see exactly what
-it did.
+   Windows PowerShell:
 
-MCP is off until you turn on `grain.mcpEnabled` in settings. Setup steps for
-each client are in the [MCP docs](https://grain.tools/docs/mcp), and example
-prompts are in [`examples/agents/`](examples/agents/).
+   ```powershell
+   irm https://grain.tools/install.ps1 | iex
+   ```
 
-## Features
+2. Open a new terminal, run `grain connect`, and pick your agents.
+3. Restart the agent and ask it: "Show me the Grain demo data."
 
-| Feature | What it does |
-| --- | --- |
-| Run from the editor | `Ctrl+Enter` runs the file; **Run Query Under Cursor** runs one statement; **Run Query in New Tab** keeps the previous result |
-| Non-blocking queries | Queries run in a background process, so a slow query doesn't freeze VS Code |
-| Connection manager | Create, test, and switch database profiles without editing JSON |
-| Result grid | Sort, filter, and resize columns, see each column's SQL type, copy a selection as TSV |
-| Full export | The grid shows the first 500 rows; export re-runs the query and writes every row to CSV, TSV, or JSON |
-| Agent access over MCP | Claude Code, Cursor, and Copilot can query your connections; their results land in your panel |
-| Remote setups | Works over WSL, dev containers, GitHub Codespaces, and Remote - SSH |
+`grain connect` can set up Claude Desktop, Claude Code, VS Code, Cursor, Windsurf and Codex. We test Claude Desktop and VS Code. Steps for each agent are in [Connect your agent](https://grain.tools/docs/mcp).
 
-## Supported databases
+Each query your agent runs then shows up in the Grain panel, with its rows:
 
-<table>
-  <tr>
-    <th align="left">Relational databases</th>
-    <td align="center" width="110"><img src="media/logos/postgresql.svg" width="36" height="36" alt=""><br>PostgreSQL</td>
-    <td align="center" width="110"><img src="media/logos/mysql.svg" width="36" height="36" alt=""><br>MySQL</td>
-    <td align="center" width="110"><img src="media/logos/sqlserver.svg" width="36" height="36" alt=""><br>SQL Server</td>
-    <td align="center" width="110"><img src="media/logos/sqlite.svg" width="36" height="36" alt=""><br>SQLite</td>
-  </tr>
-  <tr>
-    <th align="left">Data warehouses</th>
-    <td align="center"><img src="media/logos/snowflake.svg" width="36" height="36" alt=""><br>Snowflake</td>
-    <td align="center"><img src="media/logos/bigquery.svg" width="36" height="36" alt=""><br>BigQuery</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <th align="left">Query engines &amp; lakehouses</th>
-    <td align="center"><img src="media/logos/trino.svg" width="36" height="36" alt=""><br>Trino / Presto</td>
-    <td align="center"><img src="media/logos/duckdb.svg" width="36" height="36" alt=""><br>DuckDB</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <th align="left">Search</th>
-    <td align="center"><img src="media/logos/elasticsearch.svg" width="36" height="36" alt=""><br>Elasticsearch</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
+![The Grain panel in VS Code showing the rows of the same query](https://grain.tools/screenshots/vscode-agent-rows.png)
 
-Through Trino or Presto you can query your cluster's Iceberg, Delta Lake, and Hive tables.
-DuckDB queries local CSV and Parquet files directly.
+## Connect your database
 
-PostgreSQL and Trino / Presto are bundled with the extension. The others load
-their driver on first use, and if a driver is missing, Grain tells you what to
-install.
+Run **Grain: Manage connections** from the Command Palette and add a connection. Grain supports ten databases:
 
-Need another database? [Request a connector](https://github.com/pattrnlabs/grain/issues/new?template=03-connector-request.yml).
-Requests with the most 👍 get built first.
+PostgreSQL, MySQL (and MariaDB), StarRocks, SQL Server, SQLite, DuckDB, Trino, Snowflake, BigQuery and Elasticsearch.
 
-## Examples
+Grain can also query CSV, Parquet and JSON files without a connection. Some databases need a driver, and Grain offers to download it the first time. See [Connectors](https://grain.tools/docs/connectors).
 
-Runnable queries for [Postgres](examples/postgres/), [MySQL](examples/mysql/),
-[Elasticsearch](examples/elasticsearch/), and [DuckDB](examples/duckdb/), plus
-[agent prompts](examples/agents/). Open any `.sql` file with Grain installed
-and press `Ctrl+Enter`.
+## What safe mode does
+
+With safe mode on, Grain refuses agent statements that change data. On PostgreSQL, SQLite and DuckDB there is a second barrier in the database engine. On the other seven, Grain's own check of the SQL is the only barrier, so use a database login that can only read if the data matters. See [Safe mode](https://grain.tools/docs/safe-mode).
+
+When you run a statement that changes data yourself, Grain asks you to confirm it first.
 
 ## Privacy
 
-- **Your SQL, results, and passwords stay on your machine.** Passwords are
-  stored in VS Code Secret Storage, backed by your OS keychain, and never in a
-  settings file.
-- **Agents are read-only by default.** With `grain.mcpSafeMode` on (the
-  default), agents can only run `SELECT`, `SHOW`, `DESCRIBE`, `EXPLAIN`, `WITH`,
-  and metadata queries. Agents can't read stored passwords or change saved
-  connections.
-- **Telemetry is anonymous.** Grain sends usage data that never includes SQL,
-  results, credentials, hostnames, or schema names. Turn it off with
-  `grain.telemetry.enabled`.
+Your queries go from your computer to your database. They do not pass through a server we run. If you connect an agent, the agent receives the schemas and rows it asks for, and its provider's privacy policy applies to them.
 
-## FAQ
+Grain sends anonymous usage data and crash reports. Crash reports hold redacted stack traces. Neither ever includes SQL text, results, credentials, host names, or table and column names. You can turn this off in Grain settings under **General**, and Grain also follows the VS Code telemetry setting. See the [privacy policy](https://grain.tools/docs/privacy).
 
-**Is Grain open source?**\
-No. Grain is closed-source. This repo holds the issue tracker, docs, and
-examples.
+## Help
 
-**Which databases does it support?**\
-The nine listed [above](#supported-databases). To ask for another one,
-[request a connector](https://github.com/pattrnlabs/grain/issues/new?template=03-connector-request.yml).
+- [Documentation](https://grain.tools/docs)
+- [What changed in each version](https://github.com/pattrnlabs/grain/blob/main/CHANGELOG.md)
+- [Report a bug or ask a question](https://github.com/pattrnlabs/grain/issues)
+- Email: support@pattrnlabs.com
 
-**Do my queries or passwords leave my machine?**\
-No. There's no Grain server. Queries go straight from VS Code to your database,
-and passwords stay in your OS keychain. See [Privacy](#privacy) for what the
-anonymous telemetry does and doesn't include.
-
-**How do I connect Claude Code or Cursor?**\
-Turn on `grain.mcpEnabled`, then follow the steps for your client in the
-[MCP docs](https://grain.tools/docs/mcp).
-
-**Why does my database show a driver error?**\
-Some connectors load their driver on first use. The error message names what
-to install. If it's still failing after that,
-[file a bug report](https://github.com/pattrnlabs/grain/issues/new?template=01-bug-report.yml)
-with the Output panel logs (**View → Output → Grain**).
-
-## Getting help
-
-- **Bug:** [file a bug report](https://github.com/pattrnlabs/grain/issues/new?template=01-bug-report.yml)
-- **Feature idea:** [file a feature request](https://github.com/pattrnlabs/grain/issues/new?template=02-feature-request.yml)
-- **New database:** [request a connector](https://github.com/pattrnlabs/grain/issues/new?template=03-connector-request.yml)
-- **Question:** check the [FAQ](#faq) and [docs](https://grain.tools/docs), then [ask a question](https://github.com/pattrnlabs/grain/issues/new?template=04-question.yml)
-
-We don't have a fixed roadmap yet. What we build next depends a lot on what
-people ask for here, especially connector requests. See
-[CONTRIBUTING.md](CONTRIBUTING.md) for how to file a good issue.
-
-## Star History 
-[![Star History Chart](https://api.star-history.com/chart?repos=pattrnlabs/grain&type=date&legend=bottom-right)](https://www.star-history.com/?repos=pattrnlabs%2Fgrain&type=date&legend=bottom-right)
-
-## License
-
-Grain is closed-source. See [LICENSE](LICENSE).
+Grain is free to use for personal and business work. It is not open source. See the [terms of use](https://grain.tools/docs/terms).

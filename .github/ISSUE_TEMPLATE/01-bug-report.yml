@@ -43,19 +43,23 @@ body:
     attributes:
       label: Grain version
       description: "Extensions view → Grain, or Help → About"
-      placeholder: "0.10.0"
+      placeholder: "1.0.0"
     validations: { required: true }
   - type: dropdown
     id: connector
     attributes:
       label: Connector
       options:
-        - Postgres
-        - MySQL
-        - Elasticsearch
+        - PostgreSQL
+        - MySQL or MariaDB
+        - StarRocks
+        - SQL Server
+        - SQLite
         - DuckDB
+        - Trino
         - Snowflake
         - BigQuery
+        - Elasticsearch
         - Other / not connector-specific
     validations: { required: true }
   - type: input
