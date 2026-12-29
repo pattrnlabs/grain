@@ -1,0 +1,11 @@
+{
+  "name": "grain-tools",
+  "displayName": "Grain SQL",
+  "version": "1.0.1",
+  "description": "Teaches Claude to query your databases and data files with Grain, which runs on your machine with read-only safe mode on by default.",
+  "author": { "name": "Pattrnlabs", "url": "https://grain.tools" },
+  "homepage": "https://grain.tools",
+  "repository": "https://github.com/pattrnlabs/grain",
+  "license": "MIT",
+  "keywords": ["sql", "database", "duckdb", "postgres", "trino", "sqlite"]
+}
