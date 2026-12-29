@@ -11,7 +11,7 @@ Grain lets Claude query your databases and data files from your own computer. Yo
 
 ## What you need
 
-This plugin contains only the skill that teaches Claude to use Grain. Grain itself is a separate program that you install on your computer from https://grain.tools. If it is missing, Claude tells you and asks before it installs anything.
+This plugin contains only the skill that teaches Claude to use Grain. Grain itself is a separate program that you install on your computer from [grain.tools](https://grain.tools). If it is missing, Claude tells you and asks before it installs anything.
 
 ## Try it
 
@@ -20,10 +20,10 @@ This plugin contains only the skill that teaches Claude to use Grain. Grain itse
 
 ## Privacy Policy
 
-Grain runs on your computer. Pattrnlabs never receives your queries, results or passwords. Your agent receives the results of the queries it runs. Grain sends anonymous usage telemetry, which you can turn off. Full policy: https://grain.tools/docs/privacy.
+Grain runs on your computer. Pattrnlabs never receives your queries, results or passwords. Your agent receives the results of the queries it runs. Grain sends anonymous usage telemetry, which you can turn off. Read the [full privacy policy](https://grain.tools/docs/privacy).
 
 ## Help and license
 
-Guides are at https://grain.tools/docs. Contact: support@pattrnlabs.com.
+Read the [guides](https://grain.tools/docs), [report a problem](https://github.com/pattrnlabs/grain/issues) or write to support@pattrnlabs.com.
 
 This plugin is MIT licensed. The Grain program is free to use and is not open source.

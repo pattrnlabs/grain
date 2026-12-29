@@ -5,6 +5,9 @@
   "description": "Teaches Claude to query your databases and data files with Grain, which runs on your machine with read-only safe mode on by default.",
   "author": { "name": "Pattrnlabs", "url": "https://grain.tools" },
   "homepage": "https://grain.tools",
+  "documentationUrl": "https://grain.tools/docs",
+  "supportUrl": "https://github.com/pattrnlabs/grain/issues",
+  "privacyPolicyUrl": "https://grain.tools/docs/privacy",
   "repository": "https://github.com/pattrnlabs/grain",
   "license": "MIT",
   "keywords": ["sql", "database", "duckdb", "postgres", "trino", "sqlite"]
