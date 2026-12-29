@@ -20,7 +20,7 @@ This plugin contains only the skill that teaches Claude to use Grain. Grain itse
 
 ## Privacy Policy
 
-Grain runs on your computer. Pattrnlabs never receives your queries, results or passwords. Your agent receives the results of the queries it runs. Grain sends anonymous usage telemetry, which you can turn off. Read the [full privacy policy](https://grain.tools/docs/privacy).
+Grain runs on your computer. Pattrnlabs never receives your queries, results or passwords. Your agent receives the results of the queries it runs. Grain sends anonymous usage events and crash reports to PostHog, never your SQL, results or passwords, and you can turn this off. When you use BigQuery or another hosted database, your queries go from your computer straight to that database. Read the [full privacy policy](https://grain.tools/docs/privacy).
 
 ## Help and license
 
