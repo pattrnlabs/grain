@@ -1,5 +1,5 @@
 {
-  "name": "grain-tools",
+  "name": "pattrnlabs-grain",
   "displayName": "Grain SQL",
   "version": "1.0.1",
   "description": "Teaches Claude to query your databases and data files with Grain, which runs on your machine with read-only safe mode on by default.",
