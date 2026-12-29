@@ -1,0 +1,14 @@
+{
+  "name": "grain-tools",
+  "displayName": "Grain SQL",
+  "version": "1.0.1",
+  "description": "Query your databases from Cursor with read-only safe mode on by default, and see every query the agent runs.",
+  "author": { "name": "Pattrnlabs", "url": "https://grain.tools" },
+  "homepage": "https://grain.tools",
+  "repository": "https://github.com/pattrnlabs/grain",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["sql", "database", "duckdb", "postgres", "mcp"],
+  "mcpServers": "cursor-mcp.json",
+  "skills": "skills/"
+}

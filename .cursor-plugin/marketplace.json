@@ -1,0 +1,12 @@
+{
+  "name": "grain",
+  "owner": { "name": "Pattrnlabs", "email": "hi@pattrnlabs.com" },
+  "metadata": { "description": "Grain, safe SQL for agents" },
+  "plugins": [
+    {
+      "name": "grain-tools",
+      "source": "plugins/grain-cursor",
+      "description": "Query your databases from Cursor with read-only safe mode on by default, and see every query the agent runs."
+    }
+  ]
+}

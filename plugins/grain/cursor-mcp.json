@@ -3,6 +3,7 @@
     "grain": {
       "type": "stdio",
       "command": "${CURSOR_PLUGIN_ROOT}/scripts/grain-mcp",
+      "args": ["--stdio"],
       "env": {
         "GRAIN_CLIENT": "cursor"
       }
